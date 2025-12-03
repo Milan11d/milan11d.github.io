@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rimnik duo consalting doo</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Arial", sans-serif;
+            background: #f4f4f4;
+            color: #222;
+        }
+        h2 {
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        section {
+            padding: 80px 10%;
+            border-bottom: 4px solid #000;
+        }
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #e6e6e6;
+        }
+        .hero-text {
+            max-width: 50%;
+        }
+        .hero img {
+            width: 45%;
+            border: 6px solid #000;
+        }
+        .btn {
+            margin-top: 25px;
+            display: inline-block;
+            padding: 12px 28px;
+            background: #000;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            border: 3px solid #000;
+        }
+        .services, .advantages, .process {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+        .card {
+            background: #fff;
+            padding: 25px;
+            border: 4px solid #000;
+        }
+        .contact-section {
+            height: 100vh;
+            background: #dcdcdc;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .contact-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+        }
+        .contact-form {
+            width: 45%;
+            background: #fff;
+            padding: 30px;
+            border: 4px solid #000;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 12px 0;
+            border: 2px solid #000;
+        }
+        footer {
+            background: #000;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 1. HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Rimnik duo consalting doo</h1>
+        <p style="font-size:18px; line-height:1.6;">
+            Stručna podrška u oblasti menadžmenta, poslovnog razvoja i IT rešenja 
+            za organizacije koje žele stabilan rast. Naš tim kombinuje analitički pristup,
+            savremene tehnologije i praktična iskustva kako bi unapredio efikasnost i rezultate vašeg poslovanja.
+        </p>
+        <a class="btn" href="#kontakt">Kontakt</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1603201667141-5a2d4c673378?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8b2ZmaWNlJTIwdGVhbXxlbnwwfHwwfHx8MA%3D%3D" alt="Office Team" />
+</section>
+
+<!-- 2. ABOUT -->
+<section>
+    <h2>Ko smo mi</h2>
+    <p style="max-width: 800px; line-height:1.7; font-size:17px;">
+        Rimnik duo consalting doo je konsultantska kompanija specijalizovana za unapređenje poslovnih struktura 
+        i digitalnu transformaciju organizacija različitih veličina. Naš fokus je da detaljno analiziramo procese 
+        klijenata, identifikujemo ključne izazove i predložimo konkretna, merljiva i održiva rešenja. 
+        Kroz kombinaciju menadžment ekspertize i tehničkog znanja, omogućavamo stabilan razvoj i 
+        povećanje efikasnosti. Naš pristup nije šablonski, već duboko prilagođen svakom klijentu, uz stalnu 
+        podršku tokom implementacije predloga. Verujemo u transparentnu saradnju i dugoročna partnerstva.
+    </p>
+</section>
+
+<!-- 3. SERVICES -->
+<section>
+    <h2>Šta radimo</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>Menadžment konsalting</h3>
+            <p>
+                Analiziramo strukturu kompanije, procese upravljanja i strategije rasta. 
+                Pomažemo organizacijama da unaprede donošenje odluka, organizaciju rada i operativnu efikasnost. 
+                Naš pristup obuhvata jasne preporuke koje se mogu odmah primeniti u praksi.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Poslovni konsalting</h3>
+            <p>
+                Radimo detaljne procene tržišta, internih kapaciteta i finansijskih mogućnosti. 
+                Kreiramo planove razvoja i optimizujemo poslovne modele. Fokusiramo se na povećanje profitabilnosti 
+                i smanjenje operativnih rizika kroz pametna rešenja.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>IT Podrška i Sistemska Rešenja</h3>
+            <p>
+                Pružamo svakodnevnu IT podršku, održavanje sistema i implementaciju novih tehnologija. 
+                Optimizujemo IT infrastrukturu kako bi se povećala bezbednost i pouzdanost poslovanja. 
+                Naš tim nudi sigurna i skalabilna digitalna rešenja.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 4. ADVANTAGES -->
+<section>
+    <h2>Zašto baš mi</h2>
+
+    <div class="advantages">
+        <div class="card">
+            <h3>Praktična rešenja bez suvišne teorije</h3>
+            <p>
+                Svaki naš predlog je zasnovan na realnim potrebama i može se odmah primeniti. 
+                Fokusiramo se na merljive rezultate i opipljive promene u funkcionisanju vašeg poslovanja.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Iskustvo iz različitih industrija</h3>
+            <p>
+                Razumemo specifičnosti širokog spektra sektora, što nam omogućava da kombinujemo znanja 
+                i pronađemo najoptimalnije pristupe za vaš biznis.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Dugoročna podrška i partnerstvo</h3>
+            <p>
+                Ne završavamo saradnju sa isporučenim dokumentom — ostajemo uz vas kroz ceo proces 
+                implementacije i prilagođavanja rešenja.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 5. PROCESS -->
+<section>
+    <h2>Kako radimo</h2>
+
+    <div class="process">
+        <div class="card">
+            <h3>1. Analiza i dijagnostika</h3>
+            <p>
+                Detaljno sagledavamo sve procese, izazove i ciljeve klijenta kako bismo stvorili jasnu sliku stanja.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>2. Razvoj rešenja</h3>
+            <p>
+                Na osnovu analize kreiramo konkretne, personalizovane predloge koji unapređuju poslovne rezultate.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>3. Implementacija i podrška</h3>
+            <p>
+                Pomažemo u sprovođenju preporuka i pratimo njihove efekte, uz kontinuiranu podršku i optimizaciju.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 6. CONTACT -->
+<section class="contact-section" id="kontakt">
+    <h2>Ostanimo u kontaktu</h2>
+
+    <div class="contact-container">
+        <div style="width:45%; line-height:1.7; font-size:17px;">
+            <p>
+                Pozivamo vas da nam se obratite putem e-pošte kako bismo zajedno razmotrili načine 
+                za unapređenje vašeg poslovanja. Naš tim je spreman da sasluša vaše izazove i predloži 
+                jasno definisana, praktična i dugoročna rešenja.
+            </p>
+            <p><b>Email:</b> team@rimnikduoconsalting.pro</p>
+            <p><b>Adresa:</b> Juriga Gagarina 231, Beograd 11000, PAK 191268</p>
+        </div>
+
+        <div class="contact-form">
+            <h3>Kontakt forma</h3>
+            <form>
+                <input type="text" placeholder="Vaše ime" required />
+                <input type="email" placeholder="Email adresa" required />
+                <textarea rows="4" placeholder="Vaša poruka"></textarea>
+                <button class="btn" type="submit">Pošalji</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- 8. FOOTER -->
+<footer>
+    © 2025 Rimnik duo consalting doo — Sva prava zadržana.
+</footer>
+
+</body>
+</html>
